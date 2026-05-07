@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Stephen 👋
 
-<!--
-**Stephen-Thomson/Stephen-Thomson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack TypeScript Engineer focused on secure and distributed systems.
 
-Here are some ideas to get you started:
+I build real-world applications including:
+- Secure messaging platforms
+- Digital media marketplaces
+- Blockchain-integrated systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- TypeScript, JavaScript
+- React, React Native
+- Node.js
+- MongoDB
+- @bsv/sdk and distributed overlay services
+
+## 🚀 Featured Projects
+
+- **Convo Messenger** (Project Babbage)
+  Secure messaging app using encryption and overlay-based delivery  
+  *Role: Built frontend architecture, message handling, and encryption integration*
+
+- **Tempo** (Project Babbage)
+  Encrypted digital music marketplace with preview playback  
+  *Role: Full-stack development including frontend UI and backend wallet integration*
+
+- **ForgePass**
+  Deterministic password generator (Android, Play Store)
+
+- **Trove Tracker**
+  Inventory tracking app with Google Drive backup integration
+
+## 🌐 Website
+https://vorthomson.com
+
+## 📫 Connect
+- LinkedIn: (https://www.linkedin.com/in/stephen-thomson/)
