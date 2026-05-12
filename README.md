@@ -30,6 +30,10 @@ I build real-world applications including:
 - **Trove Tracker**
   Inventory tracking app with Google Drive backup integration
 
+- **SprayNavigator**
+  Field navigation and mapping application developed for Three Rivers Mosquito & Vector Control operations  
+  *Role: Full-stack development and application design*
+
 ## 🌐 Website
 https://vorthomson.com
 
